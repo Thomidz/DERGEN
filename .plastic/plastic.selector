@@ -1,0 +1,3 @@
+repository "Projek GrafKom GK tau/Projek GK tau@1375634049554@cloud"
+  path "/"
+    smartbranch "/main"
